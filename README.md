@@ -1,63 +1,64 @@
 <div align="center">
 
-<img height="140" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="coding animation" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7AA2F7&height=120&section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A371F7&center=true&vCenter=true&width=700&lines=Hi,+I%27m+Roje+Alasdair;Security+and+networking+student;Looking+for+an+OJT+placement" alt="Hi, I'm Roje Alasdair. Security and networking student. Looking for an OJT placement." />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=7AA2F7&center=true&vCenter=true&width=800&height=60&repeat=false&lines=ROJE+ALASDAIR" alt="Roje Alasdair" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&pause=1200&color=38BDAE&center=true&vCenter=true&width=700&height=60&lines=%3E+hello,+world;%3E+security+/+networking+/+web+and+android;%3E+building+tools,+labs,+and+apps" alt="Typing animation" />
 
 <a href="https://www.linkedin.com/in/roje-alasdair-evangelista-00630b291/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-3D59A1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 </div>
 
-### About me
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=ABOUT" alt="About" />
 
-🎓 **Studying:** BSIT at PUP, Manila
+```text
+$ cat profile.txt
 
-🔭 **Recent work:** Alarma, n3rve, and sl33p
+  name       roje alasdair evangelista
+  study      bsit @ pup, manila
+  work       founder @ 777heaven records
+  focus      security testing / wi-fi / networking
+  learning   network pentesting / cisco / linux
+  status     building in public
+```
 
-🌱 **Learning:** network pentesting, Cisco networking, and Linux
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=FEATURED" alt="Featured" />
 
-🔐 **Focus:** security testing in authorized labs and Wi-Fi security
+| # | PROJECT | WHAT IT DOES | STACK |
+| :-: | --- | --- | --- |
+| `01` | [**Alarma**](https://github.com/AlasdairDev/alarma-app) | Commuter app that wakes you before your stop and sends an SOS if a trip goes wrong. 400 tests. | `.NET MAUI` `C#` |
+| `02` | [**n3rve**](https://github.com/AlasdairDev/project-n3rve) | GPU-accelerated WPA/WPA2 passphrase recovery with PH ISP default-key checks and engagement reports. Authorized testing only. | `Python` `Hashcat` |
+| `03` | [**sl33p**](https://github.com/AlasdairDev/project-sl33p) | Memory obfuscation and detection lab with a read-only behavioral hunter. | `Python` `C#` `AES-256-GCM` |
+| `04` | [**Whxrl**](https://github.com/AlasdairDev/whxrl) | Network-wide DNS sinkhole on an M5StickS3 that blocks ads and trackers on every device. | `ESP32-S3` `C++` |
+| `05` | [**D1zzy Market**](https://github.com/AlasdairDev/project-d1zzy) | Privacy-first marketplace prototype with signed listings and encrypted chat. Not a live service. | `Python` |
+| `06` | [**777-HashHarden**](https://github.com/AlasdairDev/777-HashHarden) | Strips metadata from music files and logs a SHA-256 hash before distribution. | `Python` |
 
-🎵 **Outside of school:** I run 777heaven Records, an independent label with a 46-artist roster
+*More:* [WUBlock](https://github.com/AlasdairDev/WUBlock) · [DormBound](https://github.com/AlasdairDev/DormBound) · [777hvnrx-pitchingform](https://github.com/AlasdairDev/777hvnrx-pitchingform) · [Portfolio](https://alasdairdev.github.io/rojealasdair/)
 
-💼 **Looking for:** an OJT placement in security or networking
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=STACK" alt="Stack" />
 
-### Featured projects
+`SECURITY`
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**Alarma**](https://github.com/AlasdairDev/alarma-app) | Commuter app that wakes you before your stop and sends an SOS if a trip goes wrong. 400 tests. | .NET MAUI, C# |
-| [**n3rve**](https://github.com/AlasdairDev/project-n3rve) | GPU-accelerated WPA/WPA2 passphrase recovery with PH ISP default-key checks and engagement reports. Authorized testing only. | Python, Hashcat |
-| [**sl33p**](https://github.com/AlasdairDev/project-sl33p) | Memory obfuscation and detection lab with a read-only behavioral hunter. | Python, C#, AES-256-GCM |
-| [**Whxrl**](https://github.com/AlasdairDev/whxrl) | Network-wide DNS sinkhole on an M5StickS3 that blocks ads and trackers on every device. | ESP32-S3, C++ |
-| [**D1zzy Market**](https://github.com/AlasdairDev/project-d1zzy) | Privacy-first marketplace prototype with signed listings and encrypted chat. Not a live service. | Python |
-| [**777-HashHarden**](https://github.com/AlasdairDev/777-HashHarden) | Strips metadata from music files and logs a SHA-256 hash before distribution. | Python |
-| [**WUBlock**](https://github.com/AlasdairDev/WUBlock) | Turns Windows Update off, and back on when you want updates. | Batch |
-| [**DormBound**](https://github.com/AlasdairDev/DormBound) | Wi-Fi and router tuning for a dorm network, including MTU and latency. | Batch |
-| [**777hvnrx-pitchingform**](https://github.com/AlasdairDev/777hvnrx-pitchingform) | A form for artists and bands to send pitch documents. | EJS |
-| [**Portfolio**](https://alasdairdev.github.io/rojealasdair/) | My portfolio site. | Static site |
+![Hashcat](https://img.shields.io/badge/Hashcat-6E40C9?style=for-the-badge) ![aircrack-ng](https://img.shields.io/badge/aircrack--ng-6E40C9?style=for-the-badge) ![Frida](https://img.shields.io/badge/Frida-6E40C9?style=for-the-badge) ![MobSF](https://img.shields.io/badge/MobSF-6E40C9?style=for-the-badge)
 
-### Tech stack
+`LANGUAGES`
 
-**Security**
+![Python](https://img.shields.io/badge/Python-3D59A1?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-3D59A1?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-3D59A1?style=for-the-badge&logo=cplusplus&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-3D59A1?style=for-the-badge&logo=dart&logoColor=white)
 
-![Hashcat](https://img.shields.io/badge/Hashcat-8957E5?style=for-the-badge) ![aircrack-ng](https://img.shields.io/badge/aircrack--ng-8957E5?style=for-the-badge) ![Frida](https://img.shields.io/badge/Frida-8957E5?style=for-the-badge) ![MobSF](https://img.shields.io/badge/MobSF-8957E5?style=for-the-badge)
+`PLATFORMS`
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Frameworks and platforms**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=for-the-badge&logo=fastapi&logoColor=white) ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-0F766E?style=for-the-badge&logo=dotnet&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-0F766E?style=for-the-badge&logo=flutter&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-0F766E?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-0F766E?style=for-the-badge&logo=sqlite&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-0F766E?style=for-the-badge&logo=linux&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0F766E?style=for-the-badge&logo=windows&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-0F766E?style=for-the-badge&logo=cisco&logoColor=white)
 
 <div align="center">
 
-<h3>GitHub stats</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=500&height=40&repeat=false&lines=STATS" alt="Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=AlasdairDev&show_icons=true&theme=dark&hide_border=true&custom_title=GitHub+Stats" height="170" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=AlasdairDev&theme=dark&hide_border=true" height="170" alt="GitHub streak" />
+<img src="https://github-readme-stats.vercel.app/api?username=AlasdairDev&show_icons=true&theme=tokyonight&hide_border=true&custom_title=GitHub+Stats" height="170" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com?user=AlasdairDev&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7AA2F7&height=120&section=footer" width="100%" alt="" />
