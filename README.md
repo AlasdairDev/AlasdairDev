@@ -25,18 +25,17 @@ $ cat profile.txt
   status     building in public
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=FEATURED" alt="Featured" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=LATEST+PROJECTS" alt="Latest projects" />
 
-| # | PROJECT | WHAT IT DOES | STACK |
+| # | PROJECT | STACK | HIGHLIGHTS |
 | :-: | --- | --- | --- |
-| `01` | [**Alarma**](https://github.com/AlasdairDev/alarma-app) | Commuter app that wakes you before your stop and sends an SOS if a trip goes wrong. 400 tests. | `.NET MAUI` `C#` |
-| `02` | [**n3rve**](https://github.com/AlasdairDev/project-n3rve) | GPU-accelerated WPA/WPA2 passphrase recovery with PH ISP default-key checks and engagement reports. Authorized testing only. | `Python` `Hashcat` |
-| `03` | [**sl33p**](https://github.com/AlasdairDev/project-sl33p) | Memory obfuscation and detection lab with a read-only behavioral hunter. | `Python` `C#` `AES-256-GCM` |
-| `04` | [**Whxrl**](https://github.com/AlasdairDev/whxrl) | Network-wide DNS sinkhole on an M5StickS3 that blocks ads and trackers on every device. | `ESP32-S3` `C++` |
-| `05` | [**D1zzy Market**](https://github.com/AlasdairDev/project-d1zzy) | Privacy-first marketplace prototype with signed listings and encrypted chat. Not a live service. | `Python` |
-| `06` | [**777-HashHarden**](https://github.com/AlasdairDev/777-HashHarden) | Strips metadata from music files and logs a SHA-256 hash before distribution. | `Python` |
+| `01` | **[sl33p](https://github.com/AlasdairDev/project-sl33p)**<br>Memory Obfuscation & Detection Lab | `Python` `C#` `AES-256-GCM` | A process encrypts its own 64 KiB memory in place, then restores and verifies it with SHA-256. Detected 7/7 technique variants across 71 tests. |
+| `02` | **[n3rve](https://github.com/AlasdairDev/project-n3rve)**<br>Wireless Security Assessment Toolkit | `Python` `Hashcat` `aircrack-ng` | Extends the open-source handshakeCracker with PH ISP default-key derivation, PH hashcat rules, engagement reports, and 200+ tests. |
+| `03` | **[Whxrl](https://github.com/AlasdairDev/whxrl)**<br>Network-Wide DNS Sinkhole | `ESP32-S3` `C++` | Firmware that filters DNS network-wide with ~600,000 domains packed as 32-bit hashes in PSRAM. Adds TLS-verified refresh and DoH-bootstrap blocking. |
+| `04` | **[D1zzy Market](https://github.com/AlasdairDev/project-d1zzy)**<br>Privacy-First Tor Marketplace | `FastAPI` `Python` `Tor` `libsodium` | Tor-only marketplace prototype with client-verified Ed25519 listings, Double Ratchet E2EE chat, and 94 passing tests. |
+| `05` | **NavAlert**<br>Commuter Route & Safety App (Capstone) | `Flutter` `Dart` `Kotlin` `SQLite/SQLCipher` | Four-person capstone: offline-first Android app with Dijkstra route planning and LTFRB fare estimates. Tested with 70 commuters over one week. |
 
-*More:* [WUBlock](https://github.com/AlasdairDev/WUBlock) · [DormBound](https://github.com/AlasdairDev/DormBound) · [777hvnrx-pitchingform](https://github.com/AlasdairDev/777hvnrx-pitchingform) · [Portfolio](https://alasdairdev.github.io/rojealasdair/)
+*Also built:* [Alarma](https://github.com/AlasdairDev/alarma-app) · [777-HashHarden](https://github.com/AlasdairDev/777-HashHarden) · [DormBound](https://github.com/AlasdairDev/DormBound) · [WUBlock](https://github.com/AlasdairDev/WUBlock) · [777HVN Portal](https://github.com/AlasdairDev/777hvnrx-pitchingform) · [Portfolio](https://alasdairdev.github.io/rojealasdair/)
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&pause=1000&color=BB9AF7&center=false&vCenter=true&width=500&height=40&repeat=false&lines=STACK" alt="Stack" />
 
